@@ -10,9 +10,6 @@ CS1090A Final Project, Group 51: Amalia Andersen, Cole Simon, Ethan Bysfield
 
 ## How to run
 
-1. Clone this repository and open the notebook from the repository folder, so that `./data` is next to it.
-2. Run all cells in order (Kernel > Restart & Run All). The first code cell installs the packages.
-
 The notebook uses relative paths only (`./data`). `USE_GOOGLE_DRIVE` is set to `False`. We only turned it on for our own Colab runs.
 
 ## Data
@@ -27,3 +24,7 @@ All data comes from public sources, and no API keys are needed:
 `data/raw/` holds the files exactly as we downloaded them. When a cached file is present, the notebook reads it and doesn't download it again. This matters because Yahoo revises old prices and drops delisted tickers, so a fresh download would not match our numbers exactly. The notebook rebuilds everything in `data/clean/` and `data/reports/` from `data/raw/`, so those folders are not in the repository.
 
 The only download on every run is the five-stock Yahoo test in section 2a, which needs an internet connection. If a raw file is missing, the notebook downloads it again from the original source.
+
+## Downloading the data again
+
+To rebuild the dataset from the original sources, delete or rename `data/raw/` and run the notebook. Each source is downloaded in its own section (1: S&P 500 membership, 2: Yahoo prices, 8: FRED, 9a and the earnings section: SEC EDGAR) and saved to `data/raw/`. Before running, set `SEC_EMAIL` in section 9a to your own email, since the SEC asks for a contact in the User-Agent. A full download takes a few hours because of the pauses between requests, and the results can differ slightly from ours because Yahoo revises past prices and drops delisted tickers.
