@@ -1,0 +1,33 @@
+{
+  "batch_id": 61,
+  "symbols": [
+    "PGN",
+    "PGR",
+    "PH",
+    "PHM",
+    "PKG",
+    "PKI",
+    "PLD",
+    "PLL",
+    "PLTR",
+    "PM"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "PGR",
+    "PH",
+    "PHM",
+    "PKG",
+    "PLD",
+    "PLTR",
+    "PM"
+  ],
+  "missing_tickers": [
+    "PGN",
+    "PKI",
+    "PLL"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:10:31.370213+00:00"
+}

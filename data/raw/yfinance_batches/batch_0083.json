@@ -1,0 +1,33 @@
+{
+  "batch_id": 83,
+  "symbols": [
+    "WYND",
+    "WYNN",
+    "X",
+    "XEC",
+    "XEL",
+    "XL",
+    "XLNX",
+    "XOM",
+    "XRAY",
+    "XRX"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "WYNN",
+    "XEL",
+    "XOM",
+    "XRAY",
+    "XRX"
+  ],
+  "missing_tickers": [
+    "WYND",
+    "X",
+    "XEC",
+    "XL",
+    "XLNX"
+  ],
+  "rows": 21190,
+  "downloaded_at_utc": "2026-11-12T18:13:09.025460+00:00"
+}

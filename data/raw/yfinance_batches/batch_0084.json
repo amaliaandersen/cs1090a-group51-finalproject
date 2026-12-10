@@ -1,0 +1,29 @@
+{
+  "batch_id": 84,
+  "symbols": [
+    "XTO",
+    "XYL",
+    "XYZ",
+    "YUM",
+    "ZBH",
+    "ZBRA",
+    "ZION",
+    "ZTS"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "XYL",
+    "XYZ",
+    "YUM",
+    "ZBH",
+    "ZBRA",
+    "ZION",
+    "ZTS"
+  ],
+  "missing_tickers": [
+    "XTO"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:13:14.727452+00:00"
+}

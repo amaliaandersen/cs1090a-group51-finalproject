@@ -1,0 +1,33 @@
+{
+  "batch_id": 15,
+  "symbols": [
+    "CERN",
+    "CF",
+    "CFG",
+    "CFN",
+    "CHD",
+    "CHK",
+    "CHRW",
+    "CHTR",
+    "CI",
+    "CIEN"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CF",
+    "CFG",
+    "CHD",
+    "CHRW",
+    "CHTR",
+    "CI",
+    "CIEN"
+  ],
+  "missing_tickers": [
+    "CERN",
+    "CFN",
+    "CHK"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:05:13.155037+00:00"
+}

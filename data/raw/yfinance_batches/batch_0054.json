@@ -1,0 +1,33 @@
+{
+  "batch_id": 54,
+  "symbols": [
+    "MWW",
+    "MXIM",
+    "MYL",
+    "NAVI",
+    "NBL",
+    "NBR",
+    "NCLH",
+    "NDAQ",
+    "NDSN",
+    "NE"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "NAVI",
+    "NBR",
+    "NCLH",
+    "NDAQ",
+    "NDSN",
+    "NE"
+  ],
+  "missing_tickers": [
+    "MWW",
+    "MXIM",
+    "MYL",
+    "NBL"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:09:42.789234+00:00"
+}

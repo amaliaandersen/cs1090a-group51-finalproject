@@ -1,0 +1,33 @@
+{
+  "batch_id": 29,
+  "symbols": [
+    "EXPE",
+    "EXR",
+    "F",
+    "FANG",
+    "FAST",
+    "FB",
+    "FBHS",
+    "FCPT",
+    "FCX",
+    "FDO"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "EXPE",
+    "EXR",
+    "F",
+    "FANG",
+    "FAST",
+    "FB",
+    "FCPT",
+    "FCX"
+  ],
+  "missing_tickers": [
+    "FBHS",
+    "FDO"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:06:50.597706+00:00"
+}

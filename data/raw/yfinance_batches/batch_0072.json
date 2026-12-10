@@ -1,0 +1,33 @@
+{
+  "batch_id": 72,
+  "symbols": [
+    "SWY",
+    "SYF",
+    "SYK",
+    "SYMC",
+    "SYY",
+    "T",
+    "TAP",
+    "TDC",
+    "TDG",
+    "TDY"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "SYF",
+    "SYK",
+    "SYY",
+    "T",
+    "TAP",
+    "TDC",
+    "TDG",
+    "TDY"
+  ],
+  "missing_tickers": [
+    "SWY",
+    "SYMC"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:11:46.318509+00:00"
+}

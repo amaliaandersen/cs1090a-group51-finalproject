@@ -1,0 +1,33 @@
+{
+  "batch_id": 44,
+  "symbols": [
+    "KHC",
+    "KIM",
+    "KKR",
+    "KLAC",
+    "KMB",
+    "KMI",
+    "KMX",
+    "KO",
+    "KORS",
+    "KR"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "KHC",
+    "KIM",
+    "KKR",
+    "KLAC",
+    "KMB",
+    "KMI",
+    "KMX",
+    "KO",
+    "KR"
+  ],
+  "missing_tickers": [
+    "KORS"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:08:34.370607+00:00"
+}

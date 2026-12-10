@@ -1,0 +1,33 @@
+{
+  "batch_id": 23,
+  "symbols": [
+    "DISCA",
+    "DISCK",
+    "DISH",
+    "DLR",
+    "DLTR",
+    "DNB",
+    "DNR",
+    "DO",
+    "DOC",
+    "DOV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "DLR",
+    "DLTR",
+    "DOC",
+    "DOV"
+  ],
+  "missing_tickers": [
+    "DISCA",
+    "DISCK",
+    "DISH",
+    "DNB",
+    "DNR",
+    "DO"
+  ],
+  "rows": 16952,
+  "downloaded_at_utc": "2026-11-12T18:06:05.786407+00:00"
+}

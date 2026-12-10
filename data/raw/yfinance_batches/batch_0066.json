@@ -1,0 +1,33 @@
+{
+  "batch_id": 66,
+  "symbols": [
+    "ROK",
+    "ROL",
+    "ROP",
+    "ROST",
+    "RRC",
+    "RRD",
+    "RSG",
+    "RSHCQ",
+    "RTN",
+    "RTX"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "ROK",
+    "ROL",
+    "ROP",
+    "ROST",
+    "RRC",
+    "RSG",
+    "RTX"
+  ],
+  "missing_tickers": [
+    "RRD",
+    "RSHCQ",
+    "RTN"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:11:04.089870+00:00"
+}

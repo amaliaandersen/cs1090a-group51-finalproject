@@ -1,0 +1,33 @@
+{
+  "batch_id": 20,
+  "symbols": [
+    "CTAS",
+    "CTL",
+    "CTLT",
+    "CTRA",
+    "CTSH",
+    "CTVA",
+    "CTXS",
+    "CVC",
+    "CVH",
+    "CVNA"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CTAS",
+    "CTSH",
+    "CTVA",
+    "CVNA"
+  ],
+  "missing_tickers": [
+    "CTL",
+    "CTLT",
+    "CTRA",
+    "CTXS",
+    "CVC",
+    "CVH"
+  ],
+  "rows": 16952,
+  "downloaded_at_utc": "2026-11-12T18:05:45.775388+00:00"
+}

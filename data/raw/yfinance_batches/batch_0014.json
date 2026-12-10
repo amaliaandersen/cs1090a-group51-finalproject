@@ -1,0 +1,33 @@
+{
+  "batch_id": 14,
+  "symbols": [
+    "CCEP",
+    "CCI",
+    "CCL",
+    "CDAY",
+    "CDNS",
+    "CDW",
+    "CE",
+    "CEG",
+    "CELG",
+    "CEPH"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CCEP",
+    "CCI",
+    "CCL",
+    "CDNS",
+    "CDW",
+    "CE",
+    "CEG"
+  ],
+  "missing_tickers": [
+    "CDAY",
+    "CELG",
+    "CEPH"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:05:06.926563+00:00"
+}

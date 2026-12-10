@@ -1,0 +1,33 @@
+{
+  "batch_id": 11,
+  "symbols": [
+    "BLL",
+    "BMC",
+    "BMS",
+    "BMY",
+    "BNI",
+    "BNY",
+    "BR",
+    "BRCM",
+    "BRK-B",
+    "BRO"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "BMY",
+    "BNY",
+    "BR",
+    "BRK-B",
+    "BRO"
+  ],
+  "missing_tickers": [
+    "BLL",
+    "BMC",
+    "BMS",
+    "BNI",
+    "BRCM"
+  ],
+  "rows": 21190,
+  "downloaded_at_utc": "2026-11-12T18:04:48.332065+00:00"
+}

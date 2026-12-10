@@ -1,0 +1,33 @@
+{
+  "batch_id": 70,
+  "symbols": [
+    "SPG",
+    "SPGI",
+    "SPLS",
+    "SRCL",
+    "SRE",
+    "STE",
+    "STI",
+    "STJ",
+    "STLD",
+    "STR"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "SPG",
+    "SPGI",
+    "SPLS",
+    "SRE",
+    "STE",
+    "STI",
+    "STLD"
+  ],
+  "missing_tickers": [
+    "SRCL",
+    "STJ",
+    "STR"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:11:32.270260+00:00"
+}

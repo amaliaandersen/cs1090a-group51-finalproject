@@ -1,0 +1,33 @@
+{
+  "batch_id": 31,
+  "symbols": [
+    "FIS",
+    "FISV",
+    "FITB",
+    "FIX",
+    "FL",
+    "FLEX",
+    "FLIR",
+    "FLR",
+    "FLS",
+    "FLT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "FIS",
+    "FISV",
+    "FITB",
+    "FIX",
+    "FLEX",
+    "FLR",
+    "FLS"
+  ],
+  "missing_tickers": [
+    "FL",
+    "FLIR",
+    "FLT"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:07:04.547128+00:00"
+}

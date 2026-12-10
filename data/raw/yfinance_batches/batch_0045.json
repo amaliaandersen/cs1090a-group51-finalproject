@@ -1,0 +1,33 @@
+{
+  "batch_id": 45,
+  "symbols": [
+    "KRFT",
+    "KSS",
+    "KSU",
+    "KVUE",
+    "L",
+    "LB",
+    "LDOS",
+    "LEG",
+    "LEN",
+    "LH"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "KSS",
+    "L",
+    "LB",
+    "LDOS",
+    "LEN",
+    "LH"
+  ],
+  "missing_tickers": [
+    "KRFT",
+    "KSU",
+    "KVUE",
+    "LEG"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:08:40.914156+00:00"
+}

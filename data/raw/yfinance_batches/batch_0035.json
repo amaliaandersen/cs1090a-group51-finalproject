@@ -1,0 +1,33 @@
+{
+  "batch_id": 35,
+  "symbols": [
+    "GNW",
+    "GOOG",
+    "GOOGL",
+    "GPC",
+    "GPN",
+    "GPS",
+    "GR",
+    "GRMN",
+    "GS",
+    "GT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "GNW",
+    "GOOG",
+    "GOOGL",
+    "GPC",
+    "GPN",
+    "GRMN",
+    "GS",
+    "GT"
+  ],
+  "missing_tickers": [
+    "GPS",
+    "GR"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:07:32.607157+00:00"
+}

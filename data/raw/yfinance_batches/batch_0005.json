@@ -1,0 +1,33 @@
+{
+  "batch_id": 5,
+  "symbols": [
+    "ANDV",
+    "ANET",
+    "ANF",
+    "ANRZQ",
+    "ANSS",
+    "ANTM",
+    "AON",
+    "AOS",
+    "APA",
+    "APC"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "ANET",
+    "ANF",
+    "AON",
+    "AOS",
+    "APA",
+    "APC"
+  ],
+  "missing_tickers": [
+    "ANDV",
+    "ANRZQ",
+    "ANSS",
+    "ANTM"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:04:09.657946+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 36,
+  "symbols": [
+    "GWW",
+    "HAL",
+    "HAR",
+    "HAS",
+    "HBAN",
+    "HBI",
+    "HCA",
+    "HCBK",
+    "HCP",
+    "HD"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "GWW",
+    "HAL",
+    "HAS",
+    "HBAN",
+    "HCA",
+    "HD"
+  ],
+  "missing_tickers": [
+    "HAR",
+    "HBI",
+    "HCBK",
+    "HCP"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:07:39.263287+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 2,
+  "symbols": [
+    "AEE",
+    "AEP",
+    "AES",
+    "AET",
+    "AFL",
+    "AGN",
+    "AIG",
+    "AIV",
+    "AIZ",
+    "AJG"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "AEE",
+    "AEP",
+    "AES",
+    "AFL",
+    "AIG",
+    "AIV",
+    "AIZ",
+    "AJG"
+  ],
+  "missing_tickers": [
+    "AET",
+    "AGN"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:03:49.734295+00:00"
+}

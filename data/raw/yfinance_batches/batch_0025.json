@@ -1,0 +1,33 @@
+{
+  "batch_id": 25,
+  "symbols": [
+    "DXC",
+    "DXCM",
+    "EA",
+    "EBAY",
+    "ECHO",
+    "ECL",
+    "ED",
+    "EFX",
+    "EG",
+    "EIX"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "DXC",
+    "DXCM",
+    "EBAY",
+    "ECHO",
+    "ECL",
+    "ED",
+    "EFX",
+    "EG",
+    "EIX"
+  ],
+  "missing_tickers": [
+    "EA"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:06:19.665538+00:00"
+}

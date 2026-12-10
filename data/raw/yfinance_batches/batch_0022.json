@@ -1,0 +1,33 @@
+{
+  "batch_id": 22,
+  "symbols": [
+    "DE",
+    "DECK",
+    "DELL",
+    "DF",
+    "DFS",
+    "DG",
+    "DGX",
+    "DHI",
+    "DHR",
+    "DIS"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "DE",
+    "DECK",
+    "DELL",
+    "DG",
+    "DGX",
+    "DHI",
+    "DHR",
+    "DIS"
+  ],
+  "missing_tickers": [
+    "DF",
+    "DFS"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:05:59.042040+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 42,
+  "symbols": [
+    "J",
+    "JAVA",
+    "JBHT",
+    "JBL",
+    "JCI",
+    "JCP",
+    "JEC",
+    "JEF",
+    "JKHY",
+    "JNJ"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "J",
+    "JAVA",
+    "JBHT",
+    "JBL",
+    "JCI",
+    "JEF",
+    "JKHY",
+    "JNJ"
+  ],
+  "missing_tickers": [
+    "JCP",
+    "JEC"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:08:20.835025+00:00"
+}

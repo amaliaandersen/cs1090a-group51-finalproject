@@ -1,0 +1,33 @@
+{
+  "batch_id": 0,
+  "symbols": [
+    "A",
+    "AABA",
+    "AAL",
+    "AAP",
+    "AAPL",
+    "ABBV",
+    "ABC",
+    "ABMD",
+    "ABNB",
+    "ABT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "A",
+    "AAL",
+    "AAP",
+    "AAPL",
+    "ABBV",
+    "ABNB",
+    "ABT"
+  ],
+  "missing_tickers": [
+    "AABA",
+    "ABC",
+    "ABMD"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:03:35.347436+00:00"
+}

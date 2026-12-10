@@ -1,0 +1,11 @@
+yfinance
+pyarrow
+xgboost
+shap
+arch
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+requests

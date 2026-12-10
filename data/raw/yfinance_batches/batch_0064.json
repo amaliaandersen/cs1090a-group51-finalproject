@@ -1,0 +1,33 @@
+{
+  "batch_id": 64,
+  "symbols": [
+    "Q",
+    "QCOM",
+    "QEP",
+    "QLGC",
+    "QRVO",
+    "R",
+    "RAI",
+    "RCL",
+    "RDC",
+    "RDDT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "Q",
+    "QCOM",
+    "R",
+    "RCL",
+    "RDDT"
+  ],
+  "missing_tickers": [
+    "QEP",
+    "QLGC",
+    "QRVO",
+    "RAI",
+    "RDC"
+  ],
+  "rows": 21190,
+  "downloaded_at_utc": "2026-11-12T18:10:50.793462+00:00"
+}

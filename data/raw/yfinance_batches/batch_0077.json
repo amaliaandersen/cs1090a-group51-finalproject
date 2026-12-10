@@ -1,0 +1,32 @@
+{
+  "batch_id": 77,
+  "symbols": [
+    "UAL",
+    "UBER",
+    "UDR",
+    "UHS",
+    "ULTA",
+    "UNH",
+    "UNM",
+    "UNP",
+    "UPS",
+    "URBN"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "UAL",
+    "UBER",
+    "UDR",
+    "UHS",
+    "ULTA",
+    "UNH",
+    "UNM",
+    "UNP",
+    "UPS",
+    "URBN"
+  ],
+  "missing_tickers": [],
+  "rows": 42380,
+  "downloaded_at_utc": "2026-11-12T18:12:22.421999+00:00"
+}

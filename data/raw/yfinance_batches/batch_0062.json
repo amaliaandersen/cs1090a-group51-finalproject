@@ -1,0 +1,32 @@
+{
+  "batch_id": 62,
+  "symbols": [
+    "PNC",
+    "PNR",
+    "PNW",
+    "PODD",
+    "POM",
+    "POOL",
+    "PPG",
+    "PPL",
+    "PRGO",
+    "PRU"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "PNC",
+    "PNR",
+    "PNW",
+    "PODD",
+    "POM",
+    "POOL",
+    "PPG",
+    "PPL",
+    "PRGO",
+    "PRU"
+  ],
+  "missing_tickers": [],
+  "rows": 42380,
+  "downloaded_at_utc": "2026-11-12T18:10:38.576973+00:00"
+}

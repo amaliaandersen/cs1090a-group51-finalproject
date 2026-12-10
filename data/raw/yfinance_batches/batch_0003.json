@@ -1,0 +1,33 @@
+{
+  "batch_id": 3,
+  "symbols": [
+    "AKAM",
+    "AKS",
+    "ALB",
+    "ALGN",
+    "ALK",
+    "ALL",
+    "ALLE",
+    "ALTR",
+    "ALXN",
+    "AMAT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "AKAM",
+    "ALB",
+    "ALGN",
+    "ALK",
+    "ALL",
+    "ALLE",
+    "AMAT"
+  ],
+  "missing_tickers": [
+    "AKS",
+    "ALTR",
+    "ALXN"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:03:56.478570+00:00"
+}

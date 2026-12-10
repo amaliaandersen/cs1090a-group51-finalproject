@@ -1,0 +1,33 @@
+{
+  "batch_id": 34,
+  "symbols": [
+    "GGP",
+    "GHC",
+    "GILD",
+    "GIS",
+    "GL",
+    "GLW",
+    "GM",
+    "GMCR",
+    "GME",
+    "GNRC"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "GHC",
+    "GILD",
+    "GIS",
+    "GL",
+    "GLW",
+    "GM",
+    "GME",
+    "GNRC"
+  ],
+  "missing_tickers": [
+    "GGP",
+    "GMCR"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:07:25.064031+00:00"
+}

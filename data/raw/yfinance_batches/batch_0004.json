@@ -1,0 +1,32 @@
+{
+  "batch_id": 4,
+  "symbols": [
+    "AMCR",
+    "AMD",
+    "AME",
+    "AMG",
+    "AMGN",
+    "AMP",
+    "AMT",
+    "AMTM",
+    "AMZN",
+    "AN"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "AMCR",
+    "AMD",
+    "AME",
+    "AMG",
+    "AMGN",
+    "AMP",
+    "AMT",
+    "AMTM",
+    "AMZN",
+    "AN"
+  ],
+  "missing_tickers": [],
+  "rows": 42380,
+  "downloaded_at_utc": "2026-11-12T18:04:03.505852+00:00"
+}

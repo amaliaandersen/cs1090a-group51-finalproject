@@ -1,0 +1,33 @@
+{
+  "batch_id": 59,
+  "symbols": [
+    "PANW",
+    "PARA",
+    "PAYC",
+    "PAYX",
+    "PBCT",
+    "PBG",
+    "PBI",
+    "PCAR",
+    "PCG",
+    "PCL"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "PANW",
+    "PARA",
+    "PAYC",
+    "PAYX",
+    "PBI",
+    "PCAR",
+    "PCG",
+    "PCL"
+  ],
+  "missing_tickers": [
+    "PBCT",
+    "PBG"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:10:16.633020+00:00"
+}

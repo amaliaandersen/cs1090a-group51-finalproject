@@ -1,0 +1,33 @@
+{
+  "batch_id": 9,
+  "symbols": [
+    "BBWI",
+    "BBY",
+    "BCR",
+    "BDK",
+    "BDX",
+    "BEAM",
+    "BEN",
+    "BF-B",
+    "BG",
+    "BHF"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "BBWI",
+    "BBY",
+    "BDX",
+    "BEAM",
+    "BEN",
+    "BF-B",
+    "BG",
+    "BHF"
+  ],
+  "missing_tickers": [
+    "BCR",
+    "BDK"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:04:36.121733+00:00"
+}

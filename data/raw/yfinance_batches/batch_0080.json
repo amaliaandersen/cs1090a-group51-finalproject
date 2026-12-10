@@ -1,0 +1,33 @@
+{
+  "batch_id": 80,
+  "symbols": [
+    "VRTX",
+    "VST",
+    "VTR",
+    "VTRS",
+    "VZ",
+    "WAB",
+    "WAT",
+    "WBA",
+    "WBD",
+    "WCG"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "VRTX",
+    "VST",
+    "VTR",
+    "VTRS",
+    "VZ",
+    "WAB",
+    "WAT"
+  ],
+  "missing_tickers": [
+    "WBA",
+    "WBD",
+    "WCG"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:12:47.193967+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 50,
+  "symbols": [
+    "MEE",
+    "MET",
+    "META",
+    "MFE",
+    "MGM",
+    "MHK",
+    "MHS",
+    "MI",
+    "MIL",
+    "MJN"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "MET",
+    "META",
+    "MGM",
+    "MHK",
+    "MI"
+  ],
+  "missing_tickers": [
+    "MEE",
+    "MFE",
+    "MHS",
+    "MIL",
+    "MJN"
+  ],
+  "rows": 21190,
+  "downloaded_at_utc": "2026-11-12T18:09:14.663952+00:00"
+}

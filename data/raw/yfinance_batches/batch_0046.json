@@ -1,0 +1,33 @@
+{
+  "batch_id": 46,
+  "symbols": [
+    "LHX",
+    "LIFE",
+    "LII",
+    "LIN",
+    "LITE",
+    "LKQ",
+    "LLL",
+    "LLTC",
+    "LLY",
+    "LM"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "LHX",
+    "LIFE",
+    "LII",
+    "LIN",
+    "LITE",
+    "LKQ",
+    "LLY"
+  ],
+  "missing_tickers": [
+    "LLL",
+    "LLTC",
+    "LM"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:08:47.389521+00:00"
+}

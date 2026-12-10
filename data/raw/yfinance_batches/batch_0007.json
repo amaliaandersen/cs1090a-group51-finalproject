@@ -1,0 +1,33 @@
+{
+  "batch_id": 7,
+  "symbols": [
+    "ATGE",
+    "ATI",
+    "ATO",
+    "ATVI",
+    "AVB",
+    "AVGO",
+    "AVP",
+    "AVY",
+    "AWK",
+    "AXON"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "ATI",
+    "ATO",
+    "AVGO",
+    "AVY",
+    "AWK",
+    "AXON"
+  ],
+  "missing_tickers": [
+    "ATGE",
+    "ATVI",
+    "AVB",
+    "AVP"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:04:22.074892+00:00"
+}

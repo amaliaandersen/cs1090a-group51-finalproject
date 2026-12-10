@@ -1,0 +1,33 @@
+{
+  "batch_id": 53,
+  "symbols": [
+    "MS",
+    "MSCI",
+    "MSFT",
+    "MSI",
+    "MTB",
+    "MTCH",
+    "MTD",
+    "MU",
+    "MUR",
+    "MWV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "MS",
+    "MSCI",
+    "MSFT",
+    "MSI",
+    "MTB",
+    "MTCH",
+    "MTD",
+    "MU",
+    "MUR"
+  ],
+  "missing_tickers": [
+    "MWV"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:09:37.042969+00:00"
+}

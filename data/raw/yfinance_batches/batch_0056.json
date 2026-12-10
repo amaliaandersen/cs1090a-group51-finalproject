@@ -1,0 +1,33 @@
+{
+  "batch_id": 56,
+  "symbols": [
+    "NOV",
+    "NOVL",
+    "NOW",
+    "NRG",
+    "NSC",
+    "NSM",
+    "NTAP",
+    "NTRS",
+    "NUE",
+    "NVDA"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "NOV",
+    "NOW",
+    "NRG",
+    "NSC",
+    "NTAP",
+    "NTRS",
+    "NUE",
+    "NVDA"
+  ],
+  "missing_tickers": [
+    "NOVL",
+    "NSM"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:09:56.456597+00:00"
+}

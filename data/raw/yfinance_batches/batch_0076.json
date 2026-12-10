@@ -1,0 +1,33 @@
+{
+  "batch_id": 76,
+  "symbols": [
+    "TTD",
+    "TTWO",
+    "TWC",
+    "TWTR",
+    "TWX",
+    "TXN",
+    "TXT",
+    "TYL",
+    "UA",
+    "UAA"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "TTD",
+    "TTWO",
+    "TXN",
+    "TXT",
+    "TYL",
+    "UA",
+    "UAA"
+  ],
+  "missing_tickers": [
+    "TWC",
+    "TWTR",
+    "TWX"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:12:15.516359+00:00"
+}

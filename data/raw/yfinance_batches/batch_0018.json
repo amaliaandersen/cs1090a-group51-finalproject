@@ -1,0 +1,33 @@
+{
+  "batch_id": 18,
+  "symbols": [
+    "COP",
+    "COR",
+    "COST",
+    "COTY",
+    "COV",
+    "CPAY",
+    "CPB",
+    "CPGX",
+    "CPRI",
+    "CPRT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "COP",
+    "COR",
+    "COST",
+    "COTY",
+    "CPAY",
+    "CPB",
+    "CPRI",
+    "CPRT"
+  ],
+  "missing_tickers": [
+    "COV",
+    "CPGX"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:05:33.611545+00:00"
+}

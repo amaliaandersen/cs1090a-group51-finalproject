@@ -1,0 +1,33 @@
+{
+  "batch_id": 38,
+  "symbols": [
+    "HOOD",
+    "HOT",
+    "HP",
+    "HPE",
+    "HPQ",
+    "HRB",
+    "HRL",
+    "HRS",
+    "HSH",
+    "HSIC"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "HOOD",
+    "HP",
+    "HPE",
+    "HPQ",
+    "HRB",
+    "HRL",
+    "HSIC"
+  ],
+  "missing_tickers": [
+    "HOT",
+    "HRS",
+    "HSH"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:07:52.016902+00:00"
+}

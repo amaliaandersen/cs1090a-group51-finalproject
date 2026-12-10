@@ -1,0 +1,33 @@
+{
+  "batch_id": 65,
+  "symbols": [
+    "RE",
+    "REG",
+    "REGN",
+    "RF",
+    "RHI",
+    "RHT",
+    "RIG",
+    "RJF",
+    "RL",
+    "RMD"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "REG",
+    "REGN",
+    "RF",
+    "RHI",
+    "RIG",
+    "RJF",
+    "RL",
+    "RMD"
+  ],
+  "missing_tickers": [
+    "RE",
+    "RHT"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:10:57.550410+00:00"
+}

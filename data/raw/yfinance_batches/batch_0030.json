@@ -1,0 +1,33 @@
+{
+  "batch_id": 30,
+  "symbols": [
+    "FDS",
+    "FDX",
+    "FDXF",
+    "FE",
+    "FERG",
+    "FFIV",
+    "FHN",
+    "FI",
+    "FICO",
+    "FII"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "FDS",
+    "FDX",
+    "FDXF",
+    "FE",
+    "FERG",
+    "FFIV",
+    "FHN",
+    "FICO"
+  ],
+  "missing_tickers": [
+    "FI",
+    "FII"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:06:56.932016+00:00"
+}

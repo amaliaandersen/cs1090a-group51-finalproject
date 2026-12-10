@@ -1,0 +1,33 @@
+{
+  "batch_id": 81,
+  "symbols": [
+    "WDAY",
+    "WDC",
+    "WEC",
+    "WELL",
+    "WFC",
+    "WFM",
+    "WHR",
+    "WIN",
+    "WLTW",
+    "WM"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "WDAY",
+    "WDC",
+    "WEC",
+    "WELL",
+    "WFC",
+    "WHR",
+    "WM"
+  ],
+  "missing_tickers": [
+    "WFM",
+    "WIN",
+    "WLTW"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:12:54.540506+00:00"
+}

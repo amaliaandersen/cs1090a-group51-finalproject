@@ -1,0 +1,33 @@
+{
+  "batch_id": 24,
+  "symbols": [
+    "DOW",
+    "DPZ",
+    "DRE",
+    "DRI",
+    "DTE",
+    "DTV",
+    "DUK",
+    "DVA",
+    "DVN",
+    "DWDP"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "DOW",
+    "DPZ",
+    "DRI",
+    "DTE",
+    "DUK",
+    "DVA",
+    "DVN"
+  ],
+  "missing_tickers": [
+    "DRE",
+    "DTV",
+    "DWDP"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:06:12.790551+00:00"
+}

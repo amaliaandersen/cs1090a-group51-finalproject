@@ -1,0 +1,33 @@
+{
+  "batch_id": 58,
+  "symbols": [
+    "ODP",
+    "OGN",
+    "OI",
+    "OKE",
+    "OMC",
+    "ON",
+    "ORCL",
+    "ORLY",
+    "OTIS",
+    "OXY"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "OGN",
+    "OI",
+    "OKE",
+    "OMC",
+    "ON",
+    "ORCL",
+    "ORLY",
+    "OTIS",
+    "OXY"
+  ],
+  "missing_tickers": [
+    "ODP"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:10:09.779837+00:00"
+}

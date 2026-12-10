@@ -1,0 +1,33 @@
+{
+  "batch_id": 52,
+  "symbols": [
+    "MOLX",
+    "MON",
+    "MOS",
+    "MPC",
+    "MPWR",
+    "MRK",
+    "MRNA",
+    "MRO",
+    "MRSH",
+    "MRVL"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "MOS",
+    "MPC",
+    "MPWR",
+    "MRK",
+    "MRNA",
+    "MRSH",
+    "MRVL"
+  ],
+  "missing_tickers": [
+    "MOLX",
+    "MON",
+    "MRO"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:09:28.429856+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 47,
+  "symbols": [
+    "LMT",
+    "LNC",
+    "LNT",
+    "LO",
+    "LOW",
+    "LRCX",
+    "LSI",
+    "LULU",
+    "LUMN",
+    "LUV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "LMT",
+    "LNC",
+    "LNT",
+    "LOW",
+    "LRCX",
+    "LULU",
+    "LUMN",
+    "LUV"
+  ],
+  "missing_tickers": [
+    "LO",
+    "LSI"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:08:54.740615+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 75,
+  "symbols": [
+    "TRGP",
+    "TRIP",
+    "TRMB",
+    "TROW",
+    "TRV",
+    "TSCO",
+    "TSLA",
+    "TSN",
+    "TSS",
+    "TT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "TRGP",
+    "TRIP",
+    "TRMB",
+    "TROW",
+    "TRV",
+    "TSCO",
+    "TSLA",
+    "TSN",
+    "TT"
+  ],
+  "missing_tickers": [
+    "TSS"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:12:07.991583+00:00"
+}

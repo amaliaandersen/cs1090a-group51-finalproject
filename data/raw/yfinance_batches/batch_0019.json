@@ -1,0 +1,32 @@
+{
+  "batch_id": 19,
+  "symbols": [
+    "CPT",
+    "CPWR",
+    "CRH",
+    "CRL",
+    "CRM",
+    "CRWD",
+    "CSCO",
+    "CSGP",
+    "CSRA",
+    "CSX"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CPT",
+    "CPWR",
+    "CRH",
+    "CRL",
+    "CRM",
+    "CRWD",
+    "CSCO",
+    "CSGP",
+    "CSRA",
+    "CSX"
+  ],
+  "missing_tickers": [],
+  "rows": 42380,
+  "downloaded_at_utc": "2026-11-12T18:05:40.181048+00:00"
+}

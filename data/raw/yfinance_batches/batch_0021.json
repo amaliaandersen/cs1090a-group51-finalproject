@@ -1,0 +1,33 @@
+{
+  "batch_id": 21,
+  "symbols": [
+    "CVS",
+    "CVX",
+    "CXO",
+    "CZR",
+    "D",
+    "DAL",
+    "DASH",
+    "DAY",
+    "DD",
+    "DDOG"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CVS",
+    "CVX",
+    "CZR",
+    "D",
+    "DAL",
+    "DASH",
+    "DD",
+    "DDOG"
+  ],
+  "missing_tickers": [
+    "CXO",
+    "DAY"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:05:52.188789+00:00"
+}

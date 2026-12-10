@@ -1,0 +1,33 @@
+{
+  "batch_id": 71,
+  "symbols": [
+    "STT",
+    "STX",
+    "STZ",
+    "SUN",
+    "SUNEQ",
+    "SVU",
+    "SW",
+    "SWK",
+    "SWKS",
+    "SWN"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "STT",
+    "STX",
+    "STZ",
+    "SUN",
+    "SW",
+    "SWK",
+    "SWKS"
+  ],
+  "missing_tickers": [
+    "SUNEQ",
+    "SVU",
+    "SWN"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:11:38.951399+00:00"
+}

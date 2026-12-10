@@ -1,0 +1,33 @@
+{
+  "batch_id": 17,
+  "symbols": [
+    "CMS",
+    "CNC",
+    "CNP",
+    "CNX",
+    "COF",
+    "COG",
+    "COHR",
+    "COIN",
+    "COL",
+    "COO"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CMS",
+    "CNC",
+    "CNP",
+    "CNX",
+    "COF",
+    "COHR",
+    "COIN",
+    "COO"
+  ],
+  "missing_tickers": [
+    "COG",
+    "COL"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:05:27.026530+00:00"
+}

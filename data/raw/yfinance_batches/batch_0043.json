@@ -1,0 +1,33 @@
+{
+  "batch_id": 43,
+  "symbols": [
+    "JNPR",
+    "JNS",
+    "JOY",
+    "JPM",
+    "JWN",
+    "K",
+    "KDP",
+    "KEY",
+    "KEYS",
+    "KG"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "JPM",
+    "KDP",
+    "KEY",
+    "KEYS",
+    "KG"
+  ],
+  "missing_tickers": [
+    "JNPR",
+    "JNS",
+    "JOY",
+    "JWN",
+    "K"
+  ],
+  "rows": 21190,
+  "downloaded_at_utc": "2026-11-12T18:08:26.968447+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 69,
+  "symbols": [
+    "SLG",
+    "SLM",
+    "SMCI",
+    "SNA",
+    "SNDK",
+    "SNI",
+    "SNPS",
+    "SO",
+    "SOLS",
+    "SOLV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "SLG",
+    "SLM",
+    "SMCI",
+    "SNA",
+    "SNDK",
+    "SNPS",
+    "SO",
+    "SOLS",
+    "SOLV"
+  ],
+  "missing_tickers": [
+    "SNI"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:11:25.926140+00:00"
+}

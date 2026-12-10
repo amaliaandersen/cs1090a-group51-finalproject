@@ -1,0 +1,33 @@
+{
+  "batch_id": 74,
+  "symbols": [
+    "TIE",
+    "TIF",
+    "TJX",
+    "TKO",
+    "TLAB",
+    "TMK",
+    "TMO",
+    "TMUS",
+    "TPL",
+    "TPR"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "TJX",
+    "TKO",
+    "TMO",
+    "TMUS",
+    "TPL",
+    "TPR"
+  ],
+  "missing_tickers": [
+    "TIE",
+    "TIF",
+    "TLAB",
+    "TMK"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:11:59.278093+00:00"
+}

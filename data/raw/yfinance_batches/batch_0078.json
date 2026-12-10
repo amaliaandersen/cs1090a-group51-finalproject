@@ -1,0 +1,33 @@
+{
+  "batch_id": 78,
+  "symbols": [
+    "URI",
+    "USB",
+    "UTX",
+    "V",
+    "VAR",
+    "VEEV",
+    "VFC",
+    "VIAB",
+    "VIAC",
+    "VIAV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "URI",
+    "USB",
+    "V",
+    "VEEV",
+    "VFC",
+    "VIAV"
+  ],
+  "missing_tickers": [
+    "UTX",
+    "VAR",
+    "VIAB",
+    "VIAC"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:12:28.844540+00:00"
+}

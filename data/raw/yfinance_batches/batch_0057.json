@@ -1,0 +1,33 @@
+{
+  "batch_id": 57,
+  "symbols": [
+    "NVLS",
+    "NVR",
+    "NWL",
+    "NWS",
+    "NWSA",
+    "NXPI",
+    "NYT",
+    "NYX",
+    "O",
+    "ODFL"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "NVR",
+    "NWL",
+    "NWS",
+    "NWSA",
+    "NXPI",
+    "NYT",
+    "O",
+    "ODFL"
+  ],
+  "missing_tickers": [
+    "NVLS",
+    "NYX"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:10:03.269446+00:00"
+}

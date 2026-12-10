@@ -1,0 +1,33 @@
+{
+  "batch_id": 10,
+  "symbols": [
+    "BHGE",
+    "BIG",
+    "BIIB",
+    "BIO",
+    "BJS",
+    "BK",
+    "BKNG",
+    "BKR",
+    "BLDR",
+    "BLK"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "BIIB",
+    "BIO",
+    "BKNG",
+    "BKR",
+    "BLDR",
+    "BLK"
+  ],
+  "missing_tickers": [
+    "BHGE",
+    "BIG",
+    "BJS",
+    "BK"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:04:41.941662+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 26,
+  "symbols": [
+    "EKDKQ",
+    "EL",
+    "ELV",
+    "EMC",
+    "EME",
+    "EMN",
+    "EMR",
+    "ENDP",
+    "ENPH",
+    "EOG"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "EL",
+    "ELV",
+    "EMC",
+    "EME",
+    "EMN",
+    "EMR",
+    "ENPH",
+    "EOG"
+  ],
+  "missing_tickers": [
+    "EKDKQ",
+    "ENDP"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:06:26.201010+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 82,
+  "symbols": [
+    "WMB",
+    "WMT",
+    "WPX",
+    "WRB",
+    "WRK",
+    "WSM",
+    "WST",
+    "WTW",
+    "WU",
+    "WY"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "WMB",
+    "WMT",
+    "WRB",
+    "WSM",
+    "WST",
+    "WTW",
+    "WU",
+    "WY"
+  ],
+  "missing_tickers": [
+    "WPX",
+    "WRK"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:13:02.568777+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 73,
+  "symbols": [
+    "TE",
+    "TECH",
+    "TEG",
+    "TEL",
+    "TER",
+    "TFC",
+    "TFX",
+    "TGNA",
+    "TGT",
+    "THC"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "TE",
+    "TECH",
+    "TEL",
+    "TER",
+    "TFC",
+    "TFX",
+    "TGT",
+    "THC"
+  ],
+  "missing_tickers": [
+    "TEG",
+    "TGNA"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:11:52.586140+00:00"
+}

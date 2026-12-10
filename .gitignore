@@ -1,0 +1,7 @@
+# rebuilt by the notebook from data/raw
+data/clean/
+data/reports/
+data/raw/yfinance_daily_ohlcv_raw.parquet
+*.tmp
+.ipynb_checkpoints/
+.DS_Store

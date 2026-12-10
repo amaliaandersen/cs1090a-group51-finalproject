@@ -1,0 +1,33 @@
+{
+  "batch_id": 27,
+  "symbols": [
+    "EP",
+    "EPAM",
+    "EQIX",
+    "EQR",
+    "EQT",
+    "ERIE",
+    "ES",
+    "ESRX",
+    "ESS",
+    "ESV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "EP",
+    "EPAM",
+    "EQIX",
+    "EQT",
+    "ERIE",
+    "ES",
+    "ESS"
+  ],
+  "missing_tickers": [
+    "EQR",
+    "ESRX",
+    "ESV"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:06:32.508057+00:00"
+}

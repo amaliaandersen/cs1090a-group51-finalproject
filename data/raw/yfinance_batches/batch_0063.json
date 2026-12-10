@@ -1,0 +1,33 @@
+{
+  "batch_id": 63,
+  "symbols": [
+    "PSA",
+    "PSKY",
+    "PSX",
+    "PTC",
+    "PTV",
+    "PVH",
+    "PWR",
+    "PX",
+    "PXD",
+    "PYPL"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "PSA",
+    "PSKY",
+    "PSX",
+    "PTC",
+    "PVH",
+    "PWR",
+    "PYPL"
+  ],
+  "missing_tickers": [
+    "PTV",
+    "PX",
+    "PXD"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:10:45.438524+00:00"
+}

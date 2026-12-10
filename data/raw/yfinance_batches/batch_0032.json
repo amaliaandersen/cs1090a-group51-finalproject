@@ -1,0 +1,33 @@
+{
+  "batch_id": 32,
+  "symbols": [
+    "FMC",
+    "FOSL",
+    "FOX",
+    "FOXA",
+    "FRC",
+    "FRT",
+    "FRX",
+    "FSLR",
+    "FTI",
+    "FTNT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "FMC",
+    "FOSL",
+    "FOX",
+    "FOXA",
+    "FRT",
+    "FSLR",
+    "FTI",
+    "FTNT"
+  ],
+  "missing_tickers": [
+    "FRC",
+    "FRX"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:07:11.011309+00:00"
+}

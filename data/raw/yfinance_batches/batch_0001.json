@@ -1,0 +1,33 @@
+{
+  "batch_id": 1,
+  "symbols": [
+    "ACGL",
+    "ACN",
+    "ACS",
+    "ADBE",
+    "ADI",
+    "ADM",
+    "ADP",
+    "ADS",
+    "ADSK",
+    "ADT"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "ACGL",
+    "ACN",
+    "ADBE",
+    "ADI",
+    "ADM",
+    "ADP",
+    "ADSK",
+    "ADT"
+  ],
+  "missing_tickers": [
+    "ACS",
+    "ADS"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:03:42.611322+00:00"
+}

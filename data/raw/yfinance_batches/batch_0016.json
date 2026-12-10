@@ -1,0 +1,33 @@
+{
+  "batch_id": 16,
+  "symbols": [
+    "CINF",
+    "CL",
+    "CLF",
+    "CLX",
+    "CMA",
+    "CMCSA",
+    "CMCSK",
+    "CME",
+    "CMG",
+    "CMI"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "CINF",
+    "CL",
+    "CLF",
+    "CLX",
+    "CMCSA",
+    "CME",
+    "CMG",
+    "CMI"
+  ],
+  "missing_tickers": [
+    "CMA",
+    "CMCSK"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:05:20.353751+00:00"
+}

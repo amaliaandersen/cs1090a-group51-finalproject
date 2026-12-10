@@ -1,0 +1,33 @@
+{
+  "batch_id": 51,
+  "symbols": [
+    "MKC",
+    "MKTX",
+    "MLM",
+    "MMC",
+    "MMI",
+    "MMM",
+    "MNK",
+    "MNST",
+    "MO",
+    "MOH"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "MKC",
+    "MKTX",
+    "MLM",
+    "MMI",
+    "MMM",
+    "MNST",
+    "MO",
+    "MOH"
+  ],
+  "missing_tickers": [
+    "MMC",
+    "MNK"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:09:22.105564+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 12,
+  "symbols": [
+    "BSX",
+    "BTUUQ",
+    "BWA",
+    "BX",
+    "BXLT",
+    "BXP",
+    "C",
+    "CA",
+    "CAG",
+    "CAH"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "BSX",
+    "BWA",
+    "BX",
+    "BXP",
+    "C",
+    "CAG",
+    "CAH"
+  ],
+  "missing_tickers": [
+    "BTUUQ",
+    "BXLT",
+    "CA"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:04:54.693249+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "batch_id": 60,
+  "symbols": [
+    "PCP",
+    "PDCO",
+    "PEAK",
+    "PEG",
+    "PENN",
+    "PEP",
+    "PETM",
+    "PFE",
+    "PFG",
+    "PG"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "PEG",
+    "PENN",
+    "PEP",
+    "PFE",
+    "PFG",
+    "PG"
+  ],
+  "missing_tickers": [
+    "PCP",
+    "PDCO",
+    "PEAK",
+    "PETM"
+  ],
+  "rows": 25428,
+  "downloaded_at_utc": "2026-11-12T18:10:24.599733+00:00"
+}

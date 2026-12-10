@@ -1,0 +1,33 @@
+{
+  "batch_id": 28,
+  "symbols": [
+    "ETFC",
+    "ETN",
+    "ETR",
+    "ETSY",
+    "EVHC",
+    "EVRG",
+    "EW",
+    "EXC",
+    "EXE",
+    "EXPD"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "ETN",
+    "ETR",
+    "ETSY",
+    "EVRG",
+    "EW",
+    "EXC",
+    "EXE",
+    "EXPD"
+  ],
+  "missing_tickers": [
+    "ETFC",
+    "EVHC"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:06:43.479761+00:00"
+}

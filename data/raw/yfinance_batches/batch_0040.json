@@ -1,0 +1,33 @@
+{
+  "batch_id": 40,
+  "symbols": [
+    "IEX",
+    "IFF",
+    "IGT",
+    "ILMN",
+    "INCY",
+    "INFO",
+    "INTC",
+    "INTU",
+    "INVH",
+    "IP"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "IEX",
+    "IFF",
+    "ILMN",
+    "INCY",
+    "INFO",
+    "INTC",
+    "INTU",
+    "INVH",
+    "IP"
+  ],
+  "missing_tickers": [
+    "IGT"
+  ],
+  "rows": 38142,
+  "downloaded_at_utc": "2026-11-12T18:08:06.577040+00:00"
+}

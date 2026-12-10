@@ -1,0 +1,33 @@
+{
+  "batch_id": 6,
+  "symbols": [
+    "APD",
+    "APH",
+    "APO",
+    "APOL",
+    "APP",
+    "APTV",
+    "ARE",
+    "ARES",
+    "ARG",
+    "ARNC"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "APD",
+    "APH",
+    "APO",
+    "APP",
+    "APTV",
+    "ARE",
+    "ARES"
+  ],
+  "missing_tickers": [
+    "APOL",
+    "ARG",
+    "ARNC"
+  ],
+  "rows": 29666,
+  "downloaded_at_utc": "2026-11-12T18:04:15.872439+00:00"
+}

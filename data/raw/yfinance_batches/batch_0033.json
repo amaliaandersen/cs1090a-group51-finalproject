@@ -1,0 +1,33 @@
+{
+  "batch_id": 33,
+  "symbols": [
+    "FTR",
+    "FTV",
+    "GAS",
+    "GD",
+    "GDDY",
+    "GE",
+    "GEHC",
+    "GEN",
+    "GENZ",
+    "GEV"
+  ],
+  "start": "2010-01-01",
+  "end": "2026-11-07",
+  "successful_tickers": [
+    "FTV",
+    "GD",
+    "GDDY",
+    "GE",
+    "GEHC",
+    "GEN",
+    "GENZ",
+    "GEV"
+  ],
+  "missing_tickers": [
+    "FTR",
+    "GAS"
+  ],
+  "rows": 33904,
+  "downloaded_at_utc": "2026-11-12T18:07:17.860931+00:00"
+}
